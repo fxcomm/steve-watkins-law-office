@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Steve Watkins Law Office | Apalachicola, FL</title>
+  <meta name="description" content="Premium local law office website concept for Steve Watkins Law Office in Apalachicola, Florida. Call +1 850-653-1949 to request a consultation." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #06111f;
+      --navy-2: #0b1b31;
+      --gold: #c8a45d;
+      --cream: #f7f1e6;
+      --muted: #9aa7b8;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--navy);
+      color: #fff;
+    }
+    .serif { font-family: 'Cormorant Garamond', serif; }
+    .gold-gradient { background: linear-gradient(135deg, #f1d28a, #c8a45d 45%, #8d6a2f); }
+    .text-gold { color: var(--gold); }
+    .bg-cream { background: var(--cream); }
+    .hero-bg {
+      background:
+        linear-gradient(90deg, rgba(6,17,31,.96), rgba(6,17,31,.78), rgba(6,17,31,.42)),
+        url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&q=80&w=2200');
+      background-size: cover;
+      background-position: center;
+    }
+    .glass {
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.14);
+      backdrop-filter: blur(14px);
+    }
+    .premium-card {
+      background: linear-gradient(180deg, rgba(255,255,255,.09), rgba(255,255,255,.035));
+      border: 1px solid rgba(255,255,255,.12);
+    }
+    .soft-shadow { box-shadow: 0 28px 90px rgba(0,0,0,.35); }
+    .gold-line { height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+    .map-bg {
+      background:
+        linear-gradient(rgba(6,17,31,.82), rgba(6,17,31,.88)),
+        url('https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&q=80&w=2000');
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- Top Bar -->
+  <div class="bg-[#030912] border-b border-white/10 text-xs text-slate-300">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex flex-col md:flex-row justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-location-dot text-gold"></i>
+        <span>41 Commerce St, Apalachicola, FL 32320</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+18506531949" class="hover:text-white transition"><i class="fa-solid fa-phone text-gold mr-2"></i>+1 850-653-1949</a>
+        <span class="hidden sm:inline text-white/20">|</span>
+        <span class="text-slate-400">Consultation availability by appointment</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="sticky top-0 z-50 bg-[#06111f]/90 backdrop-blur-xl border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-full gold-gradient flex items-center justify-center text-[#06111f] font-black serif text-2xl">W</div>
+        <div>
+          <div class="serif text-2xl font-bold leading-none">Steve Watkins</div>
+          <div class="text-[11px] tracking-[.25em] uppercase text-slate-400 mt-1">Law Office</div>
+        </div>
+      </a>
+      <div class="hidden lg:flex items-center gap-8 text-sm text-slate-300">
+        <a href="#practice" class="hover:text-white transition">Practice Areas</a>
+        <a href="#about" class="hover:text-white transition">About</a>
+        <a href="#reviews" class="hover:text-white transition">Reviews</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </div>
+      <a href="tel:+18506531949" class="bg-white text-[#06111f] px-5 py-3 rounded-full text-sm font-bold hover:bg-[#f1d28a] transition">Call Now</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero-bg min-h-[82vh] flex items-center">
+    <div class="max-w-7xl mx-auto px-6 py-24 grid lg:grid-cols-[1.1fr_.9fr] gap-12 items-center">
+      <div>
+        <div class="inline-flex items-center gap-3 glass rounded-full px-5 py-2 text-sm text-slate-200 mb-8">
+          <span class="w-2 h-2 rounded-full gold-gradient"></span>
+          Local legal counsel in Apalachicola, Florida
+        </div>
+        <h1 class="serif text-6xl md:text-8xl font-bold leading-[.9] tracking-tight mb-8">
+          Practical legal guidance with local accountability.
+        </h1>
+        <p class="text-lg md:text-xl text-slate-300 max-w-2xl leading-relaxed mb-10">
+          Steve Watkins Law Office serves clients from Commerce Street in Apalachicola with a direct, professional, and locally grounded approach to legal matters.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="tel:+18506531949" class="gold-gradient text-[#06111f] px-8 py-4 rounded-full font-extrabold text-center hover:scale-[1.02] transition soft-shadow">
+            <i class="fa-solid fa-phone mr-2"></i>Call +1 850-653-1949
+          </a>
+          <a href="#contact" class="border border-white/20 px-8 py-4 rounded-full font-bold text-center hover:bg-white hover:text-[#06111f] transition">Request Information</a>
+        </div>
+      </div>
+
+      <div class="glass rounded-[2rem] p-8 soft-shadow">
+        <div class="flex items-start justify-between gap-6 mb-8">
+          <div>
+            <p class="text-slate-400 text-sm uppercase tracking-[.25em] mb-2">Office Snapshot</p>
+            <h2 class="serif text-4xl font-bold">Steve Watkins Law Office</h2>
+          </div>
+          <div class="text-right">
+            <div class="text-3xl font-black text-gold">3.4</div>
+            <div class="text-xs text-slate-400">Google rating</div>
+          </div>
+        </div>
+        <div class="gold-line mb-8"></div>
+        <div class="space-y-5 text-slate-200">
+          <div class="flex gap-4">
+            <i class="fa-solid fa-scale-balanced text-gold mt-1"></i>
+            <div><strong class="block text-white">Legal Services</strong><span class="text-slate-400 text-sm">Lawyer / local law office</span></div>
+          </div>
+          <div class="flex gap-4">
+            <i class="fa-solid fa-location-dot text-gold mt-1"></i>
+            <div><strong class="block text-white">Office Address</strong><span class="text-slate-400 text-sm">41 Commerce St, Apalachicola, FL 32320</span></div>
+          </div>
+          <div class="flex gap-4">
+            <i class="fa-solid fa-comments text-gold mt-1"></i>
+            <div><strong class="block text-white">Public Review Count</strong><span class="text-slate-400 text-sm">5 public Google reviews listed in provided data</span></div>
+          </div>
+        </div>
+        <div class="mt-8 p-5 rounded-2xl bg-black/25 border border-white/10 text-sm text-slate-300 leading-relaxed">
+          This website concept does not guarantee outcomes or create an attorney-client relationship. Contact the office directly for matter-specific guidance.
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Trust Strip -->
+  <section class="bg-[#0b1b31] border-y border-white/10">
+    <div class="max-w-7xl mx-auto px-6 py-8 grid md:grid-cols-3 gap-6 text-center">
+      <div>
+        <div class="serif text-4xl font-bold text-gold">Local</div>
+        <p class="text-slate-400 text-sm mt-2">Apalachicola-based office presence</p>
+      </div>
+      <div>
+        <div class="serif text-4xl font-bold text-gold">Direct</div>
+        <p class="text-slate-400 text-sm mt-2">Clear phone-first contact path</p>
+      </div>
+      <div>
+        <div class="serif text-4xl font-bold text-gold">Professional</div>
+        <p class="text-slate-400 text-sm mt-2">Premium presentation for legal services</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Practice Areas -->
+  <section id="practice" class="py-28 px-6 bg-[#06111f]">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-3xl mb-14">
+        <p class="text-gold uppercase tracking-[.3em] text-sm font-bold mb-4">How the office may help</p>
+        <h2 class="serif text-5xl md:text-6xl font-bold mb-6">Legal support for personal, family, and local matters.</h2>
+        <p class="text-slate-400 leading-relaxed">Specific practice areas were not supplied in the listing data. The sections below are structured as editable placeholders and should be confirmed before publication.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="premium-card rounded-3xl p-8 hover:-translate-y-1 transition">
+          <i class="fa-solid fa-file-signature text-gold text-3xl mb-6"></i>
+          <h3 class="serif text-3xl font-bold mb-4">Estate & Probate Matters</h3>
+          <p class="text-slate-400 leading-relaxed">Guidance for clients navigating documents, estate administration, and probate-related issues. Confirm exact services with the office.</p>
+        </article>
+        <article class="premium-card rounded-3xl p-8 hover:-translate-y-1 transition">
+          <i class="fa-solid fa-house-chimney text-gold text-3xl mb-6"></i>
+          <h3 class="serif text-3xl font-bold mb-4">Property & Local Issues</h3>
+          <p class="text-slate-400 leading-relaxed">Support for legal questions affecting residents, property owners, and local businesses in Franklin County and surrounding areas.</p>
+        </article>
+        <article class="premium-card rounded-3xl p-8 hover:-translate-y-1 transition">
+          <i class="fa-solid fa-briefcase text-gold text-3xl mb-6"></i>
+          <h3 class="serif text-3xl font-bold mb-4">General Legal Counsel</h3>
+          <p class="text-slate-400 leading-relaxed">A direct point of contact for individuals seeking practical legal advice, document review, and next-step guidance.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-28 px-6 bg-cream text-[#06111f]">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+      <div class="relative">
+        <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&q=80&w=1400" alt="Law office interior" class="rounded-[2rem] soft-shadow w-full object-cover min-h-[520px]">
+        <div class="absolute -bottom-8 -right-4 md:-right-8 bg-[#06111f] text-white rounded-3xl p-8 max-w-sm border border-white/10">
+          <p class="text-gold uppercase tracking-[.25em] text-xs mb-3">Location</p>
+          <p class="serif text-3xl font-bold leading-tight">Commerce Street, Apalachicola</p>
+        </div>
+      </div>
+      <div>
+        <p class="text-[#8d6a2f] uppercase tracking-[.3em] text-sm font-extrabold mb-4">About the office</p>
+        <h2 class="serif text-5xl md:text-6xl font-bold leading-tight mb-8">A local law office built around access, clarity, and personal service.</h2>
+        <p class="text-slate-700 leading-relaxed mb-6 text-lg">
+          Steve Watkins Law Office is listed as a lawyer’s office at 41 Commerce St in Apalachicola, Florida. For prospective clients, the strongest website positioning is not flashy promises; it is trust, clarity, direct contact, and a professional explanation of how to begin.
+        </p>
+        <p class="text-slate-700 leading-relaxed mb-8">
+          This premium website concept is designed to convert search traffic into phone calls while presenting the office as established, serious, and locally accountable.
+        </p>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="bg-white rounded-2xl p-5 border border-black/5">
+            <strong class="block mb-2">Phone-first CTA</strong>
+            <span class="text-slate-600 text-sm">Clear call buttons throughout the page.</span>
+          </div>
+          <div class="bg-white rounded-2xl p-5 border border-black/5">
+            <strong class="block mb-2">Local relevance</strong>
+            <span class="text-slate-600 text-sm">Address and Apalachicola positioning included.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="py-28 px-6 bg-[#071426]">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col lg:flex-row justify-between gap-8 items-start mb-14">
+        <div class="max-w-3xl">
+          <p class="text-gold uppercase tracking-[.3em] text-sm font-bold mb-4">Client Reviews</p>
+          <h2 class="serif text-5xl md:text-6xl font-bold mb-6">Public feedback from the business listing.</h2>
+          <p class="text-slate-400 leading-relaxed">
+            The supplied Google listing shows a 3.4 average rating from 5 public reviews. The review section below presents the available feedback in a polished but balanced way, without pretending every review is positive.
+          </p>
+        </div>
+        <div class="glass rounded-3xl p-8 min-w-[260px] text-center">
+          <div class="text-6xl font-black text-gold">3.4</div>
+          <div class="text-slate-400 mt-2">Average rating</div>
+          <div class="flex justify-center gap-1 text-gold mt-4 text-lg">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i class="fa-regular fa-star"></i>
+          </div>
+          <div class="text-xs text-slate-500 mt-3">Based on 5 listed reviews</div>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="premium-card rounded-3xl p-8">
+          <div class="flex items-center justify-between gap-4 mb-5">
+            <div class="flex gap-1 text-gold"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <span class="text-xs text-slate-500">4 years ago</span>
+          </div>
+          <p class="text-slate-300 leading-relaxed mb-6">“Susan was wonderful to work with, thanks again.”</p>
+          <strong class="text-white">Dee Ansley</strong>
+          <p class="text-xs text-slate-500 mt-1">Public Google review excerpt</p>
+        </article>
+
+        <article class="premium-card rounded-3xl p-8">
+          <div class="flex items-center justify-between gap-4 mb-5">
+            <div class="flex gap-1 text-gold"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <span class="text-xs text-slate-500">7 years ago</span>
+          </div>
+          <p class="text-slate-300 leading-relaxed mb-6">“Great job!”</p>
+          <strong class="text-white">Naomi Kirk</strong>
+          <p class="text-xs text-slate-500 mt-1">Public Google review excerpt</p>
+        </article>
+
+        <article class="premium-card rounded-3xl p-8">
+          <div class="flex items-center justify-between gap-4 mb-5">
+            <div class="flex gap-1 text-slate-500"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i></div>
+            <span class="text-xs text-slate-500">4 years ago</span>
+          </div>
+          <p class="text-slate-300 leading-relaxed mb-6">“Beware Franklin County citizens, I hired this attorney to represent me through this probate process...”</p>
+          <strong class="text-white">Jennifer Worthy</strong>
+          <p class="text-xs text-slate-500 mt-1">Critical public Google review excerpt</p>
+        </article>
+      </div>
+
+      <div class="mt-8 grid lg:grid-cols-2 gap-6">
+        <div class="glass rounded-3xl p-8">
+          <h3 class="serif text-3xl font-bold mb-4">Review Summary</h3>
+          <p class="text-slate-400 leading-relaxed mb-5">
+            The public listing contains mixed feedback: positive comments mention helpful service and successful work, while at least one critical review raises concerns about probate representation and cost expectations.
+          </p>
+          <div class="space-y-3 text-sm">
+            <div class="flex items-center gap-4"><span class="w-24 text-slate-400">5 star</span><div class="h-2 bg-white/10 rounded-full flex-1 overflow-hidden"><div class="h-full gold-gradient w-[40%]"></div></div></div>
+            <div class="flex items-center gap-4"><span class="w-24 text-slate-400">4 star</span><div class="h-2 bg-white/10 rounded-full flex-1 overflow-hidden"><div class="h-full gold-gradient w-[0%]"></div></div></div>
+            <div class="flex items-center gap-4"><span class="w-24 text-slate-400">3 star</span><div class="h-2 bg-white/10 rounded-full flex-1 overflow-hidden"><div class="h-full gold-gradient w-[0%]"></div></div></div>
+            <div class="flex items-center gap-4"><span class="w-24 text-slate-400">2 star</span><div class="h-2 bg-white/10 rounded-full flex-1 overflow-hidden"><div class="h-full gold-gradient w-[0%]"></div></div></div>
+            <div class="flex items-center gap-4"><span class="w-24 text-slate-400">1 star</span><div class="h-2 bg-white/10 rounded-full flex-1 overflow-hidden"><div class="h-full gold-gradient w-[20%]"></div></div></div>
+          </div>
+        </div>
+
+        <div class="glass rounded-3xl p-8">
+          <h3 class="serif text-3xl font-bold mb-4">Professional Response Positioning</h3>
+          <p class="text-slate-400 leading-relaxed">
+            For a law office website, the safest premium presentation is not to hide criticism but to invite direct communication about fees, scope of work, timelines, and expectations before representation begins. This makes the site look more credible and avoids inflated claims.
+          </p>
+          <a href="tel:+18506531949" class="inline-flex mt-6 items-center gap-3 gold-gradient text-[#06111f] px-6 py-3 rounded-full font-extrabold hover:scale-[1.02] transition">
+            <i class="fa-solid fa-phone"></i> Discuss Your Matter
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="map-bg py-28 px-6">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-[.9fr_1.1fr] gap-10 items-stretch">
+      <div class="glass rounded-[2rem] p-8 md:p-10 soft-shadow">
+        <p class="text-gold uppercase tracking-[.3em] text-sm font-bold mb-4">Contact</p>
+        <h2 class="serif text-5xl font-bold mb-6">Speak with the office.</h2>
+        <p class="text-slate-300 leading-relaxed mb-8">Call the office to ask about availability, consultation procedures, fees, and whether your matter falls within the services currently offered.</p>
+        <div class="space-y-6">
+          <a href="tel:+18506531949" class="flex items-center gap-4 bg-white text-[#06111f] rounded-2xl p-5 font-bold hover:bg-[#f1d28a] transition">
+            <i class="fa-solid fa-phone text-2xl"></i>
+            <span>+1 850-653-1949</span>
+          </a>
+          <div class="flex items-start gap-4 rounded-2xl p-5 border border-white/10 bg-black/20">
+            <i class="fa-solid fa-location-dot text-gold text-2xl mt-1"></i>
+            <div>
+              <strong class="block text-white">Steve Watkins Law Office</strong>
+              <span class="text-slate-400">41 Commerce St<br>Apalachicola, FL 32320<br>United States</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="bg-white text-[#06111f] rounded-[2rem] p-8 md:p-10 soft-shadow">
+        <h3 class="serif text-4xl font-bold mb-4">Request a call back</h3>
+        <p class="text-slate-600 mb-8">Demo form only. For a live site, connect this to Formspree, Netlify Forms, Basin, or a law-office CRM.</p>
+        <div class="grid md:grid-cols-2 gap-5">
+          <div>
+            <label class="text-sm font-bold">Full Name</label>
+            <input type="text" placeholder="Your name" class="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#c8a45d]">
+          </div>
+          <div>
+            <label class="text-sm font-bold">Phone Number</label>
+            <input type="tel" placeholder="Your phone" class="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#c8a45d]">
+          </div>
+          <div class="md:col-span-2">
+            <label class="text-sm font-bold">Matter Type</label>
+            <input type="text" placeholder="Briefly describe your legal issue" class="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#c8a45d]">
+          </div>
+          <div class="md:col-span-2">
+            <label class="text-sm font-bold">Message</label>
+            <textarea rows="5" placeholder="Do not include highly sensitive information in this demo form." class="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#c8a45d]"></textarea>
+          </div>
+        </div>
+        <button type="button" class="mt-6 w-full bg-[#06111f] text-white py-4 rounded-xl font-extrabold hover:bg-[#0b1b31] transition">Submit Inquiry</button>
+        <p class="text-xs text-slate-500 mt-5 leading-relaxed">Submitting this form does not create an attorney-client relationship. A conflict check and written engagement agreement may be required before representation begins.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#030912] border-t border-white/10 px-6 py-10">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-6 text-sm text-slate-500">
+      <div>
+        <div class="serif text-2xl text-white font-bold mb-2">Steve Watkins Law Office</div>
+        <p>41 Commerce St, Apalachicola, FL 32320</p>
+      </div>
+      <div class="max-w-xl md:text-right leading-relaxed">
+        <p>Attorney advertising website concept. Information shown is based on user-supplied business listing data and should be verified before publication.</p>
+        <p class="mt-2">© 2026 Steve Watkins Law Office. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
